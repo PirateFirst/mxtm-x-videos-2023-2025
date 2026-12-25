@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="The Social Media of One. MXTM / Pirate First X Chronicle of @veejaytsunamix and @pirate_first.">
+  <title>The Social Media of One · MXTM / Pirate First</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2308111f' stroke='%23e6b85c' stroke-width='2'/%3E%3Cpolygon points='32,6 36,28 32,32 28,28' fill='%23e6b85c'/%3E%3Cpolygon points='32,58 36,36 32,32 28,36' fill='%232ea8ff'/%3E%3Cpolygon points='6,32 28,28 32,32 28,36' fill='%232ea8ff'/%3E%3Cpolygon points='58,32 36,28 32,32 36,36' fill='%23e6b85c'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="mast">
+    <div class="mast-inner">
+      <svg class="rose" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <circle cx="32" cy="32" r="29" fill="none" stroke="#e6b85c" stroke-width="1.4"/>
+        <circle cx="32" cy="32" r="22" fill="none" stroke="#2ea8ff" stroke-width="0.7" opacity="0.8"/>
+        <polygon points="32,4 35.2,28.2 32,32 28.8,28.2" fill="#e6b85c"/>
+        <polygon points="32,60 35.2,35.8 32,32 28.8,35.8" fill="#2ea8ff"/>
+        <polygon points="4,32 28.2,28.8 32,32 28.2,35.2" fill="#2ea8ff"/>
+        <polygon points="60,32 35.8,28.8 32,32 35.8,35.2" fill="#e6b85c"/>
+        <polygon points="46.5,17.5 35.4,30.2 32,32 33.8,28.6" fill="#e6b85c" opacity="0.75"/>
+        <polygon points="17.5,17.5 30.2,28.6 32,32 28.6,30.2" fill="#2ea8ff" opacity="0.75"/>
+        <polygon points="46.5,46.5 33.8,35.4 32,32 35.4,33.8" fill="#2ea8ff" opacity="0.75"/>
+        <polygon points="17.5,46.5 28.6,35.4 32,32 30.2,33.8" fill="#e6b85c" opacity="0.75"/>
+        <circle cx="32" cy="32" r="2.2" fill="#f4efe4"/>
+      </svg>
+      <div>
+        <p class="eyebrow">MXTM / Pirate First archive</p>
+        <h1>The Social Media of One</h1>
+        <p class="subtitle">MXTM / Pirate First X Chronicle (<a href="https://x.com/veejaytsunamix">@veejaytsunamix</a> &amp; <a href="https://x.com/pirate_first">@pirate_first</a>)</p>
+      </div>
+    </div>
+    <p class="note">Preserved as individual, uncompressed MP4 masters across four public repositories: <a href="https://github.com/PirateFirst/mxtm-x-videos-2023-2025">2023–2025</a>, <a href="https://github.com/PirateFirst/mxtm-x-videos-2026-part1">2026 part 1</a>, <a href="https://github.com/PirateFirst/mxtm-x-videos-2026-part2">2026 part 2</a>, <a href="https://github.com/PirateFirst/mxtm-x-videos-2026-part3">2026 part 3</a>, and the <a href="https://github.com/PirateFirst/mxtm-x-videos-2023-2025/releases/tag/v1.0-large-masters">large masters release</a>. #TheEndOfTheWorldIsCancelled</p>
+    <p class="note coverage">Video posts run from December 27, 2023. Text posts for @pirate_first are complete from account creation. Text posts for @veejaytsunamix currently cover November 22 through December 24, 2026, plus every earlier video post. Times are America/Cancun.</p>
+  </header>
+
+  <section class="stats" id="stats" aria-label="Archive totals">
+    <div><strong id="stat-posts">…</strong><span>archived posts</span></div>
+    <div><strong id="stat-videos">…</strong><span>playable videos</span></div>
+    <div><strong id="stat-span">…</strong><span>date span</span></div>
+    <div><strong id="stat-tags">…</strong><span>hashtags</span></div>
+  </section>
+
+  <nav class="repos" aria-label="Video repositories">
+    <a href="https://github.com/PirateFirst/mxtm-x-videos-2023-2025">2023–2025</a>
+    <a href="https://github.com/PirateFirst/mxtm-x-videos-2026-part1">2026 part 1</a>
+    <a href="https://github.com/PirateFirst/mxtm-x-videos-2026-part2">2026 part 2</a>
+    <a href="https://github.com/PirateFirst/mxtm-x-videos-2026-part3">2026 part 3</a>
+    <a href="https://github.com/PirateFirst/mxtm-x-videos-2023-2025/releases/tag/v1.0-large-masters">Large masters</a>
+  </nav>
+
+  <section class="controls" aria-label="Search and filters">
+    <label class="search">
+      <span class="sr">Search posts and hashtags</span>
+      <input id="q" type="search" placeholder="Search posts and hashtags" autocomplete="off" enterkeyhint="search">
+    </label>
+
+    <div class="pills" role="group" aria-label="Content">
+      <button type="button" class="pill primary" data-content="videos" aria-pressed="true">Videos Only</button>
+      <button type="button" class="pill primary" data-content="all" aria-pressed="false">All Posts</button>
+    </div>
+
+    <div class="pills" role="group" aria-label="Account">
+      <button type="button" class="pill" data-account="all" aria-pressed="true">All</button>
+      <button type="button" class="pill" data-account="veejaytsunamix" aria-pressed="false">@veejaytsunamix</button>
+      <button type="button" class="pill" data-account="pirate_first" aria-pressed="false">@pirate_first</button>
+    </div>
+
+    <div class="selects">
+      <label>Year
+        <select id="year">
+          <option value="all">All</option>
+          <option value="2026">2026</option>
+          <option value="2025">2025</option>
+          <option value="2024">2024</option>
+          <option value="2023">2023</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="sort">
+          <option value="newest">Newest</option>
+          <option value="oldest">Oldest</option>
+          <option value="liked">Most Liked</option>
+          <option value="reposted">Most Reposted</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="tagblock">
+      <p class="taglabel">Hashtags</p>
+      <div class="pills wrap" id="top-tags"></div>
+      <details class="alltags">
+        <summary id="alltags-summary">Browse all hashtags</summary>
+        <input id="tag-search" type="search" placeholder="Find a hashtag" autocomplete="off">
+        <div class="pills wrap" id="all-tags"></div>
+      </details>
+      <p class="active-tag" id="active-tag" hidden></p>
+    </div>
+  </section>
+
+  <p class="result-line" id="result-line" aria-live="polite">Loading the chronicle…</p>
+  <main id="feed" class="feed"></main>
+  <div class="more-wrap">
+    <button type="button" id="more" class="more" hidden>Load 30 more</button>
+  </div>
+
+  <footer>
+    <p>The Social Media of One · MXTM / Pirate First · #TheEndOfTheWorldIsCancelled</p>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
